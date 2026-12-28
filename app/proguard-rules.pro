@@ -32,15 +32,15 @@
 # ============================================
 # Модели данных
 # ============================================
--keep class com.example.learn_dict_cards_languages_mila.data.Word { *; }
--keep class com.example.learn_dict_cards_languages_mila.data.Folder { *; }
--keep class com.example.learn_dict_cards_languages_mila.data.FolderWithCount { *; }
--keep class com.example.learn_dict_cards_languages_mila.AzureDictionaryHelper$DictionaryEntry { *; }
+-keep class com.armondbear_cards_learn.data.Word { *; }
+-keep class com.armondbear_cards_learn.data.Folder { *; }
+-keep class com.armondbear_cards_learn.data.FolderWithCount { *; }
+-keep class com.armondbear_cards_learn.AzureDictionaryHelper$DictionaryEntry { *; }
 
 # ============================================
 # BuildConfig (страховка для доступа к ключам)
 # ============================================
--keep class com.example.learn_dict_cards_languages_mila.BuildConfig { *; }
+-keep class com.armondbear_cards_learn.BuildConfig { *; }
 
 # ============================================
 # Отладочная информация

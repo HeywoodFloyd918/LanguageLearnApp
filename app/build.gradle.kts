@@ -4,17 +4,17 @@ plugins {
 }
 
 android {
-    namespace = "com.example.learn_dict_cards_languages_mila"
+    namespace = "com.armondbear_cards_learn"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.advancedrussian_hebrewdict"
+        applicationId = "com.armondbear_cards_learn"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 3
+        versionName = "1.0.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
